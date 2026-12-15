@@ -1,0 +1,5 @@
+device_id,hostname,os,last_seen
+lab-042,LAPTOP-42.EXAMPLE.,windows,2026-12-14T10:00:00+04:00
+lab-017,kiosk-replacement.example,Windows,2026-12-01T10:00:00Z
+lab-099,spare-99.example,Linux,2026-12-13T19:00:00Z
+lab-059,pc-59.example,Linux,2026-12-07T10:00:00Z

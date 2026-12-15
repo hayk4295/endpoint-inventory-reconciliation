@@ -1,0 +1,5 @@
+device_id,hostname,os
+lab-042,laptop-42.example,Windows
+lab-031,laptop-31.example,Linux
+lab-017,kiosk-17.example,Linux
+lab-059,pc-59.example,Linux
